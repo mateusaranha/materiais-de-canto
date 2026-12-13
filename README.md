@@ -5,14 +5,19 @@ Repositório para reunir e compartilhar materiais de estudo de canto litúrgico 
 ## Materiais
 
 ### 1. Exercícios de paralage — apostila 1
-PDF da apostila de exercícios. Os áudios correspondentes serão disponibilizados por link do Google Drive.
+
+Apostila de exercícios de paralage acompanhada dos áudios correspondentes. É o material mais didático da coleção, pois apresenta explicações escritas sobre o significado dos símbolos utilizados.
+
+[**Acessar a apostila e os áudios (Google Drive)**](https://drive.google.com/drive/folders/1MUFOmfhqcKIywxfz5ityFfTns4T7qqwa)
 
 ### 2. Exercícios de paralage — apostila 2
-PDF da segunda apostila de exercícios. Os áudios correspondentes serão disponibilizados por link do Google Drive.
+
+Descrição e link serão adicionados em breve.
 
 ### 3. Exercícios com áudio incorporado
-PDF com os áudios incorporados, para reprodução diretamente no documento.
+
+PDF com os áudios incorporados, para reprodução diretamente no documento. Mais informações serão adicionadas em breve.
 
 ---
 
-Os arquivos em PDF serão organizados na pasta `arquivos/`. Os links para os áudios serão adicionados quando os materiais forem publicados.
+Os materiais poderão ser disponibilizados diretamente neste repositório ou por meio de links externos, conforme o formato dos arquivos.
